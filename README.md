@@ -82,3 +82,6 @@ I started this project with instructions from [**Random Nerd Tutorials**](https:
 #
 ![Basic - MQTT](extras/basic-MQTT.png)
 #
+
+
+Hear is a video for the referance how to configure -> https://www.youtube.com/watch?v=6JI5wZABWmA&t=456s
